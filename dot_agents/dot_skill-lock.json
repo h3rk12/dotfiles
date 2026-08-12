@@ -1,0 +1,78 @@
+{
+  "version": 3,
+  "skills": {
+    "design-taste-frontend": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "skillFolderHash": "a6d128e53b4ec0238baee751dde33bf707adb5ec",
+      "installedAt": "2026-04-30T12:11:49.961Z",
+      "updatedAt": "2026-08-12T11:44:48.789Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "installedAt": "2026-04-30T12:11:56.026Z",
+      "updatedAt": "2026-04-30T12:11:56.026Z"
+    },
+    "transitions-dev": {
+      "source": "jakubantalik/transitions-dev",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubantalik/transitions-dev.git",
+      "skillPath": "skills/transitions-dev/SKILL.md",
+      "skillFolderHash": "e12b8b9f802e5c057b8183b2485269226a9dec01",
+      "installedAt": "2026-04-30T12:59:49.244Z",
+      "updatedAt": "2026-04-30T12:59:49.244Z"
+    },
+    "oklch-skill": {
+      "source": "jakubkrehel/oklch-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/oklch-skill.git",
+      "skillPath": "skills/oklch-skill/SKILL.md",
+      "skillFolderHash": "9831d14b4bf20f3267370470cc0912ca47798143",
+      "installedAt": "2026-05-05T15:31:31.149Z",
+      "updatedAt": "2026-05-05T15:31:31.149Z"
+    },
+    "modern-web-guidance": {
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "skillFolderHash": "8729a5e725e655ba8688a93828e03131fb13857e",
+      "installedAt": "2026-05-23T16:48:06.679Z",
+      "updatedAt": "2026-05-23T16:48:06.679Z"
+    },
+    "ax": {
+      "source": "yusukebe/ax",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/yusukebe/ax.git",
+      "skillPath": "skills/ax/SKILL.md",
+      "skillFolderHash": "35a9e517254fc424e0cdb66119c5a9ae4c531328",
+      "installedAt": "2026-07-16T12:31:16.894Z",
+      "updatedAt": "2026-07-16T12:31:16.894Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "antigravity-cli",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-code-cli",
+    "opencode",
+    "warp",
+    "zed",
+    "claude-code"
+  ]
+}
