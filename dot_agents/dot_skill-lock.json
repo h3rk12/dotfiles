@@ -54,6 +54,110 @@
       "skillFolderHash": "35a9e517254fc424e0cdb66119c5a9ae4c531328",
       "installedAt": "2026-07-16T12:31:16.894Z",
       "updatedAt": "2026-07-16T12:31:16.894Z"
+    },
+    "install-anti-slop": {
+      "source": "dmmulroy/anti-slop",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dmmulroy/anti-slop.git",
+      "skillPath": "skills/install-anti-slop/SKILL.md",
+      "skillFolderHash": "31c294c983ea89bc585041cb43ec651b2df684a1",
+      "installedAt": "2026-08-21T03:04:20.535Z",
+      "updatedAt": "2026-08-21T03:04:20.535Z"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "skillFolderHash": "f0732035b8b1b60ae39454e4191caef32fa91903",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-08-29T09:35:43.977Z",
+      "updatedAt": "2026-08-29T09:35:43.977Z"
+    },
+    "wayfinder": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "skillFolderHash": "8ec0462658381bd1606d3f9db14ffc67df6a2a43",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-08-29T09:36:36.429Z",
+      "updatedAt": "2026-08-29T09:36:36.429Z"
+    },
+    "resend": {
+      "source": "resend/resend-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/resend/resend-skills.git",
+      "skillPath": "skills/resend/SKILL.md",
+      "skillFolderHash": "0ffeaadf71beb6a7065ad119094c35ae39bbc0ae",
+      "installedAt": "2026-08-29T09:48:18.329Z",
+      "updatedAt": "2026-08-29T09:48:18.329Z"
+    },
+    "better-auth-best-practices": {
+      "source": "better-auth/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/better-auth/skills.git",
+      "skillPath": "better-auth/best-practices/SKILL.md",
+      "skillFolderHash": "2ab82b0b744f426903e321f4abcf0440c6e201ca",
+      "pluginName": "auth-skills",
+      "installedAt": "2026-08-29T09:48:39.235Z",
+      "updatedAt": "2026-08-29T09:48:39.235Z"
+    },
+    "create-auth": {
+      "source": "better-auth/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/better-auth/skills.git",
+      "skillPath": "better-auth/create-auth/SKILL.md",
+      "skillFolderHash": "05ce3d9f5b7fcf20379dacc66afdfcd8f1c5cfbc",
+      "pluginName": "auth-skills",
+      "installedAt": "2026-08-29T09:48:39.240Z",
+      "updatedAt": "2026-08-29T09:48:39.240Z"
+    },
+    "notion-cli": {
+      "source": "makenotion/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/makenotion/skills.git",
+      "skillPath": "skills/notion-cli/SKILL.md",
+      "skillFolderHash": "4360360f674f12699a66fffa1ab80174abbca93b",
+      "installedAt": "2026-09-22T04:17:23.292Z",
+      "updatedAt": "2026-09-22T04:17:23.292Z"
+    },
+    "security-audit": {
+      "source": "cloudflare/security-audit-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
+      "skillPath": "skills/security-audit/SKILL.md",
+      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
+      "installedAt": "2026-10-13T02:32:35.177Z",
+      "updatedAt": "2026-10-13T02:32:35.177Z"
+    },
+    "fluid-functionalism": {
+      "source": "mickadesign/fluid-functionalism",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mickadesign/fluid-functionalism.git",
+      "skillPath": "skills/fluid-functionalism/SKILL.md",
+      "skillFolderHash": "155bf6e12263603fa73f8d0c001378a9d4c0efe5",
+      "installedAt": "2026-10-16T07:25:41.590Z",
+      "updatedAt": "2026-10-16T07:29:35.702Z"
+    },
+    "humanizer": {
+      "source": "blader/humanizer",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/blader/humanizer.git",
+      "skillPath": "SKILL.md",
+      "skillFolderHash": "8c307f367c91bd974002f10f2be2965d642c13df",
+      "pluginName": "humanizer",
+      "installedAt": "2026-10-19T06:14:06.152Z",
+      "updatedAt": "2026-10-19T06:14:06.152Z"
+    },
+    "baseline-ui": {
+      "source": "ibelick/ui-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ibelick/ui-skills.git",
+      "skillPath": "skills/baseline-ui/SKILL.md",
+      "skillFolderHash": "e7c069cfe930e7a5fe4d6fe3314d5daefd5b7ebb",
+      "installedAt": "2026-10-19T06:19:08.755Z",
+      "updatedAt": "2026-10-19T06:19:08.755Z"
     }
   },
   "dismissed": {
@@ -61,16 +165,16 @@
   },
   "lastSelectedAgents": [
     "amp",
-    "antigravity",
-    "antigravity-cli",
     "cline",
     "codex",
     "cursor",
-    "deepagents",
+    "droid",
     "gemini-cli",
     "github-copilot",
+    "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
     "zed",
     "claude-code"
