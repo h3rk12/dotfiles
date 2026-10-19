@@ -84,8 +84,14 @@ next_workspace = "prefix+)"
 # remote_image_paste = "ctrl+v" # only active in herdr --remote; empty disables raw-key image paste
 new_tab = "prefix+t"
 rename_tab = "prefix+comma"
-previous_tab = "prefix+ctrl+p"
-next_tab = "prefix+ctrl+n"
+# Match the tmux prefix keymap. Ctrl-h/j/k/l remains available through vim-herdr-navigation below.
+previous_tab = ["prefix+p", "prefix+ctrl+p"]
+next_tab = ["prefix+n", "prefix+ctrl+n"]
+focus_pane_left = ["prefix+h", "prefix+ctrl+h"]
+focus_pane_down = ["prefix+j", "prefix+ctrl+j"]
+focus_pane_up = ["prefix+k", "prefix+ctrl+k"]
+focus_pane_right = ["prefix+l", "prefix+ctrl+l"]
+last_pane = "prefix+semicolon"
 # switch_tab = "prefix+1..9"
 # switch_workspace = ""   # optional indexed binding, e.g. "prefix+shift+1..9"
 # close_tab = "prefix+shift+x"
