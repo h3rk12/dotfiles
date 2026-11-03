@@ -1,117 +1,86 @@
 {
   "version": 3,
   "skills": {
-    "design-taste-frontend": {
-      "source": "Leonxlnx/taste-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
-      "skillPath": "skills/taste-skill/SKILL.md",
-      "skillFolderHash": "a6d128e53b4ec0238baee751dde33bf707adb5ec",
-      "installedAt": "2026-04-30T12:11:49.961Z",
-      "updatedAt": "2026-08-12T11:44:48.789Z"
-    },
     "find-skills": {
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
       "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
       "installedAt": "2026-04-30T12:11:56.026Z",
-      "updatedAt": "2026-04-30T12:11:56.026Z"
+      "updatedAt": "2026-11-02T11:06:57.676Z"
     },
     "transitions-dev": {
       "source": "jakubantalik/transitions-dev",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jakubantalik/transitions-dev.git",
       "skillPath": "skills/transitions-dev/SKILL.md",
-      "skillFolderHash": "e12b8b9f802e5c057b8183b2485269226a9dec01",
+      "skillFolderHash": "93dfc32d7bf1512773de123f699e0c07e4167382",
       "installedAt": "2026-04-30T12:59:49.244Z",
-      "updatedAt": "2026-04-30T12:59:49.244Z"
-    },
-    "oklch-skill": {
-      "source": "jakubkrehel/oklch-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/jakubkrehel/oklch-skill.git",
-      "skillPath": "skills/oklch-skill/SKILL.md",
-      "skillFolderHash": "9831d14b4bf20f3267370470cc0912ca47798143",
-      "installedAt": "2026-05-05T15:31:31.149Z",
-      "updatedAt": "2026-05-05T15:31:31.149Z"
+      "updatedAt": "2026-11-02T11:07:00.955Z"
     },
     "modern-web-guidance": {
       "source": "GoogleChrome/modern-web-guidance",
       "sourceType": "github",
       "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "skillFolderHash": "8729a5e725e655ba8688a93828e03131fb13857e",
+      "skillFolderHash": "f36692bc081465b920c16c5801415f2f0627146c",
       "installedAt": "2026-05-23T16:48:06.679Z",
-      "updatedAt": "2026-05-23T16:48:06.679Z"
+      "updatedAt": "2026-11-02T11:07:05.867Z"
     },
     "ax": {
       "source": "yusukebe/ax",
       "sourceType": "github",
       "sourceUrl": "https://github.com/yusukebe/ax.git",
       "skillPath": "skills/ax/SKILL.md",
-      "skillFolderHash": "35a9e517254fc424e0cdb66119c5a9ae4c531328",
+      "skillFolderHash": "be4e42e6b11bf79f26ddd5585b6c49f5a9219aa4",
       "installedAt": "2026-07-16T12:31:16.894Z",
-      "updatedAt": "2026-07-16T12:31:16.894Z"
-    },
-    "install-anti-slop": {
-      "source": "dmmulroy/anti-slop",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/dmmulroy/anti-slop.git",
-      "skillPath": "skills/install-anti-slop/SKILL.md",
-      "skillFolderHash": "31c294c983ea89bc585041cb43ec651b2df684a1",
-      "installedAt": "2026-08-21T03:04:20.535Z",
-      "updatedAt": "2026-08-21T03:04:20.535Z"
+      "updatedAt": "2026-11-02T11:07:11.555Z"
     },
     "grilling": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/productivity/grilling/SKILL.md",
-      "skillFolderHash": "f0732035b8b1b60ae39454e4191caef32fa91903",
-      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
       "installedAt": "2026-08-29T09:35:43.977Z",
-      "updatedAt": "2026-08-29T09:35:43.977Z"
+      "updatedAt": "2026-11-02T11:07:20.951Z"
     },
     "wayfinder": {
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
-      "skillFolderHash": "8ec0462658381bd1606d3f9db14ffc67df6a2a43",
-      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
       "installedAt": "2026-08-29T09:36:36.429Z",
-      "updatedAt": "2026-08-29T09:36:36.429Z"
+      "updatedAt": "2026-11-02T11:07:28.696Z"
     },
     "resend": {
       "source": "resend/resend-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/resend/resend-skills.git",
       "skillPath": "skills/resend/SKILL.md",
-      "skillFolderHash": "0ffeaadf71beb6a7065ad119094c35ae39bbc0ae",
+      "skillFolderHash": "bfebab8d63d970bd958436d223149425fde8fe52",
       "installedAt": "2026-08-29T09:48:18.329Z",
-      "updatedAt": "2026-08-29T09:48:18.329Z"
+      "updatedAt": "2026-11-02T11:07:32.178Z"
     },
     "better-auth-best-practices": {
       "source": "better-auth/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/better-auth/skills.git",
       "skillPath": "better-auth/best-practices/SKILL.md",
-      "skillFolderHash": "2ab82b0b744f426903e321f4abcf0440c6e201ca",
-      "pluginName": "auth-skills",
+      "skillFolderHash": "2ed2719690a27752d6a01014ff217d9e3d120e43",
       "installedAt": "2026-08-29T09:48:39.235Z",
-      "updatedAt": "2026-08-29T09:48:39.235Z"
+      "updatedAt": "2026-11-02T11:07:34.838Z"
     },
     "create-auth": {
       "source": "better-auth/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/better-auth/skills.git",
       "skillPath": "better-auth/create-auth/SKILL.md",
-      "skillFolderHash": "05ce3d9f5b7fcf20379dacc66afdfcd8f1c5cfbc",
-      "pluginName": "auth-skills",
+      "skillFolderHash": "f067ac9bee972c6320d990fd044a6da37f04fdee",
       "installedAt": "2026-08-29T09:48:39.240Z",
-      "updatedAt": "2026-08-29T09:48:39.240Z"
+      "updatedAt": "2026-11-02T11:07:37.503Z"
     },
     "notion-cli": {
       "source": "makenotion/skills",
@@ -136,28 +105,536 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/mickadesign/fluid-functionalism.git",
       "skillPath": "skills/fluid-functionalism/SKILL.md",
-      "skillFolderHash": "155bf6e12263603fa73f8d0c001378a9d4c0efe5",
+      "skillFolderHash": "065fa3a86d9e0793d2bf8ecc491d82b7c526fce8",
       "installedAt": "2026-10-16T07:25:41.590Z",
-      "updatedAt": "2026-10-16T07:29:35.702Z"
+      "updatedAt": "2026-11-02T11:08:07.081Z"
     },
     "humanizer": {
       "source": "blader/humanizer",
       "sourceType": "github",
       "sourceUrl": "https://github.com/blader/humanizer.git",
       "skillPath": "SKILL.md",
-      "skillFolderHash": "8c307f367c91bd974002f10f2be2965d642c13df",
+      "skillFolderHash": "0ef9fe5bc3572734fd3ae6c448fe00a30cd5dcf0",
       "pluginName": "humanizer",
       "installedAt": "2026-10-19T06:14:06.152Z",
-      "updatedAt": "2026-10-19T06:14:06.152Z"
+      "updatedAt": "2026-11-02T11:08:10.611Z"
     },
-    "baseline-ui": {
-      "source": "ibelick/ui-skills",
+    "domain-modeling": {
+      "source": "mattpocock/skills",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/ibelick/ui-skills.git",
-      "skillPath": "skills/baseline-ui/SKILL.md",
-      "skillFolderHash": "e7c069cfe930e7a5fe4d6fe3314d5daefd5b7ebb",
-      "installedAt": "2026-10-19T06:19:08.755Z",
-      "updatedAt": "2026-10-19T06:19:08.755Z"
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "skillFolderHash": "ea30ee454ba264543dbe40737973b1a5afb9f0e6",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-10-21T02:38:06.198Z",
+      "updatedAt": "2026-10-21T02:38:06.198Z"
+    },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-10-21T02:38:06.201Z",
+      "updatedAt": "2026-10-21T02:38:06.201Z"
+    },
+    "handoff": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "skillFolderHash": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-10-21T02:38:06.202Z",
+      "updatedAt": "2026-10-21T02:38:06.202Z"
+    },
+    "shadcn": {
+      "source": "shadcn-ui/ui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/shadcn-ui/ui.git",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "skillFolderHash": "900e3dff4bc1b341db90a147bee6dbed4c2add3c",
+      "installedAt": "2026-10-23T07:56:26.192Z",
+      "updatedAt": "2026-10-23T07:56:26.192Z"
+    },
+    "migrate-radix-to-base": {
+      "source": "shadcn-ui/ui",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/shadcn-ui/ui.git",
+      "skillPath": "skills/migrate-radix-to-base/SKILL.md",
+      "skillFolderHash": "2d364edf4ed674902835157a698a7ac20780fa0f",
+      "installedAt": "2026-10-23T07:56:45.214Z",
+      "updatedAt": "2026-10-23T07:56:45.214Z"
+    },
+    "use-railway": {
+      "source": "railwayapp/railway-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/railwayapp/railway-skills.git",
+      "skillPath": "plugins/railway/skills/use-railway/SKILL.md",
+      "skillFolderHash": "b6cb958cfbce0385315f031fc76964d3b5e56ad7",
+      "installedAt": "2026-10-23T08:28:07.902Z",
+      "updatedAt": "2026-10-23T08:28:07.902Z"
+    },
+    "huashu-design": {
+      "source": "alchaincyf/huashu-design",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/alchaincyf/huashu-design.git",
+      "skillPath": "SKILL.md",
+      "skillFolderHash": "9b01ee8751679724dd43d855a532944aaa2c2b59",
+      "installedAt": "2026-10-25T09:42:50.815Z",
+      "updatedAt": "2026-11-02T11:13:53.908Z"
+    },
+    "imozuru": {
+      "source": "MaryCache/imozuru",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/MaryCache/imozuru.git",
+      "skillPath": "skills/imozuru/SKILL.md",
+      "skillFolderHash": "9a21db7dd5337061b6d0258e244e771237cef989",
+      "installedAt": "2026-10-25T10:01:01.328Z",
+      "updatedAt": "2026-11-02T11:13:56.889Z"
+    },
+    "make-interfaces-feel-better": {
+      "source": "jakubkrehel/make-interfaces-feel-better",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/make-interfaces-feel-better.git",
+      "skillPath": "skills/make-interfaces-feel-better/SKILL.md",
+      "skillFolderHash": "e880ad90e8a0a8384f5cfae2cdd6a854e2de5d89",
+      "installedAt": "2026-10-26T05:28:49.932Z",
+      "updatedAt": "2026-10-26T05:28:49.932Z"
+    },
+    "better-accessibility": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-accessibility/SKILL.md",
+      "skillFolderHash": "fab04847b6c09bf54e981098cfb03faca0e1a752",
+      "installedAt": "2026-10-26T05:29:20.968Z",
+      "updatedAt": "2026-10-26T05:29:20.968Z"
+    },
+    "better-colors": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-colors/SKILL.md",
+      "skillFolderHash": "5851236fb32cabcb93e2a6aa424305fe38a1894b",
+      "installedAt": "2026-10-26T05:29:20.974Z",
+      "updatedAt": "2026-10-26T05:29:20.974Z"
+    },
+    "better-interface": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-interface/SKILL.md",
+      "skillFolderHash": "3c70c802b8085c1f600d00421c6cc55af2eb5d44",
+      "installedAt": "2026-10-26T05:29:20.975Z",
+      "updatedAt": "2026-10-26T05:29:20.975Z"
+    },
+    "better-layout": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-layout/SKILL.md",
+      "skillFolderHash": "4c3a6e2e53026e171e79b17b0d86c8d4d8639f49",
+      "installedAt": "2026-10-26T05:29:20.977Z",
+      "updatedAt": "2026-10-26T05:29:20.977Z"
+    },
+    "better-typography": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-typography/SKILL.md",
+      "skillFolderHash": "aead1cd1526b13690c48513115030728cfbd4c2f",
+      "installedAt": "2026-10-26T05:29:20.979Z",
+      "updatedAt": "2026-10-26T05:29:20.979Z"
+    },
+    "better-ui": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-ui/SKILL.md",
+      "skillFolderHash": "6067ef3ae11c7f467cf32016741dd2591a6325f5",
+      "installedAt": "2026-10-26T05:29:20.980Z",
+      "updatedAt": "2026-10-26T05:29:20.980Z"
+    },
+    "better-writing": {
+      "source": "jakubkrehel/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/jakubkrehel/skills.git",
+      "skillPath": "skills/better-writing/SKILL.md",
+      "skillFolderHash": "91039f39cc4cc2b7c0dd16174076a09e2e222a29",
+      "installedAt": "2026-10-26T05:29:20.981Z",
+      "updatedAt": "2026-10-26T05:29:20.981Z"
+    },
+    "expo-skill-eval": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": ".claude/skills/expo-skill-eval/SKILL.md",
+      "skillFolderHash": "917e6e615ee99824de8b1144a701b7703af905c3",
+      "installedAt": "2026-10-28T07:22:42.901Z",
+      "updatedAt": "2026-11-02T11:14:01.537Z"
+    },
+    "expo-app-clip": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-app-clip/SKILL.md",
+      "skillFolderHash": "c5fd3a77478a054f9daf6441a68c70b7113515a4",
+      "installedAt": "2026-10-28T07:22:42.925Z",
+      "updatedAt": "2026-10-28T07:22:42.925Z"
+    },
+    "expo-brownfield": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-brownfield/SKILL.md",
+      "skillFolderHash": "298abb8ef482bbf182b9bfa7132b55d68d57ee17",
+      "installedAt": "2026-10-28T07:22:42.927Z",
+      "updatedAt": "2026-10-28T07:22:42.927Z"
+    },
+    "expo-data-fetching": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-data-fetching/SKILL.md",
+      "skillFolderHash": "1b139c8f65a772a7ad4c542f14a4762250c47fb5",
+      "installedAt": "2026-10-28T07:22:42.928Z",
+      "updatedAt": "2026-11-02T11:16:22.316Z"
+    },
+    "expo-design-system": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-design-system/SKILL.md",
+      "skillFolderHash": "c03e082ad74feb3c4aba458d1a7ad8375ff2c805",
+      "installedAt": "2026-10-28T07:22:42.929Z",
+      "updatedAt": "2026-11-02T11:16:28.636Z"
+    },
+    "expo-dev-client": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-dev-client/SKILL.md",
+      "skillFolderHash": "64000b2d55e20a2b35c8178ccb38eb9b71eaa6e5",
+      "installedAt": "2026-10-28T07:22:42.930Z",
+      "updatedAt": "2026-11-02T11:16:32.814Z"
+    },
+    "expo-dom": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-dom/SKILL.md",
+      "skillFolderHash": "0af57d0e8833b81a5225dcf5c02e6b59b9d0ba70",
+      "installedAt": "2026-10-28T07:22:42.931Z",
+      "updatedAt": "2026-11-02T11:16:55.849Z"
+    },
+    "expo-examples": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-examples/SKILL.md",
+      "skillFolderHash": "b0a6e46aad24e21154763d89476815b8de04b048",
+      "installedAt": "2026-10-28T07:22:42.933Z",
+      "updatedAt": "2026-11-02T11:16:59.863Z"
+    },
+    "expo-module": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-module/SKILL.md",
+      "skillFolderHash": "be796cac5d0d37604a71c46d4c9cfc8b88d9a2ae",
+      "installedAt": "2026-10-28T07:22:42.934Z",
+      "updatedAt": "2026-11-02T11:17:05.259Z"
+    },
+    "expo-native-ui": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-native-ui/SKILL.md",
+      "skillFolderHash": "be80547593e0a8998c6b68a0d9ee78482d5d922d",
+      "installedAt": "2026-10-28T07:22:42.935Z",
+      "updatedAt": "2026-11-02T11:17:13.392Z"
+    },
+    "expo-overview": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-overview/SKILL.md",
+      "skillFolderHash": "d47828865e2648b2a0ca44586fd4abaeb923fa2c",
+      "installedAt": "2026-10-28T07:22:42.936Z",
+      "updatedAt": "2026-11-02T11:17:22.817Z"
+    },
+    "expo-project-structure": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-project-structure/SKILL.md",
+      "skillFolderHash": "0023dfeedfb3100b2fd4c88d4ab3a81bff718ed9",
+      "installedAt": "2026-10-28T07:22:42.936Z",
+      "updatedAt": "2026-11-02T11:17:29.740Z"
+    },
+    "expo-router": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-router/SKILL.md",
+      "skillFolderHash": "0cd6c6d8b15d4edc1fc377f514bf70d41e60d844",
+      "installedAt": "2026-10-28T07:22:42.936Z",
+      "updatedAt": "2026-11-02T11:17:40.789Z"
+    },
+    "expo-ui": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-ui/SKILL.md",
+      "skillFolderHash": "448357b3906b4034f41facf4ed86d2fb7449453d",
+      "installedAt": "2026-10-28T07:22:42.937Z",
+      "updatedAt": "2026-11-02T11:17:51.741Z"
+    },
+    "expo-upgrade": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-upgrade/SKILL.md",
+      "skillFolderHash": "a5ef506133fa90a2ca244af24115f527fed8b5c3",
+      "installedAt": "2026-10-28T07:22:42.937Z",
+      "updatedAt": "2026-11-02T11:18:08.297Z"
+    },
+    "expo-web-to-native": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo/skills/expo-web-to-native/SKILL.md",
+      "skillFolderHash": "65dde57c93ade63d863caa921611bd2d123357b2",
+      "installedAt": "2026-10-28T07:22:42.937Z",
+      "updatedAt": "2026-11-02T11:18:32.979Z"
+    },
+    "expo-migrate-module": {
+      "source": "expo/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/expo/skills.git",
+      "skillPath": "plugins/expo-experiments/skills/expo-migrate-module/SKILL.md",
+      "skillFolderHash": "afe9c916ffd3504c5f5338503c9a0935936d28b6",
+      "installedAt": "2026-10-28T07:22:42.938Z",
+      "updatedAt": "2026-11-02T11:18:36.751Z"
+    },
+    "animate": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/animate/SKILL.md",
+      "skillFolderHash": "fe46ac61092a8cf086dce6a907fc98295a600d3d",
+      "installedAt": "2026-10-28T07:24:07.171Z",
+      "updatedAt": "2026-11-02T11:18:39.088Z"
+    },
+    "animate-expo": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/animate-expo/SKILL.md",
+      "skillFolderHash": "6874701c790c7e74926ccd0a8716647a81424c85",
+      "installedAt": "2026-10-28T07:24:07.180Z",
+      "updatedAt": "2026-11-03T02:56:26.592Z"
+    },
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "pluginName": "example-skills",
+      "installedAt": "2026-11-01T05:08:55.936Z",
+      "updatedAt": "2026-11-02T10:31:13.721Z"
+    },
+    "brand-identity": {
+      "source": "fatihaydost/brand-identity-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fatihaydost/brand-identity-skill.git",
+      "skillPath": "skills/brand-identity/SKILL.md",
+      "skillFolderHash": "d107acec967e5745c2f579b98933c3bad640c881",
+      "installedAt": "2026-11-02T00:18:50.044Z",
+      "updatedAt": "2026-11-02T00:18:50.044Z"
+    },
+    "ponytail": {
+      "source": "dietrichgebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dietrichgebert/ponytail.git",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
+      "installedAt": "2026-11-02T11:34:24.787Z",
+      "updatedAt": "2026-11-03T02:38:01.878Z"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/pbakaus/impeccable.git",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "skillFolderHash": "1f8ac53994435e13418a083940ab7c461c8c1dd5",
+      "installedAt": "2026-11-02T11:36:02.077Z",
+      "updatedAt": "2026-11-02T11:36:02.077Z"
+    },
+    "frontend-ui-engineering": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/frontend-ui-engineering/SKILL.md",
+      "skillFolderHash": "984efc18829fe11fad1bb58fa73c28be8aeb2100",
+      "installedAt": "2026-11-03T02:26:48.018Z",
+      "updatedAt": "2026-11-03T02:26:48.018Z"
+    },
+    "browser-testing-with-devtools": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/browser-testing-with-devtools/SKILL.md",
+      "skillFolderHash": "7ad5cf16aadfa2cc2d8d2bc7ec38246adf11e1c3",
+      "installedAt": "2026-11-03T02:26:48.022Z",
+      "updatedAt": "2026-11-03T02:26:48.022Z"
+    },
+    "planning-and-task-breakdown": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/planning-and-task-breakdown/SKILL.md",
+      "skillFolderHash": "3045f95a156dc71d7b5ac1e29ce795bb5cac2b71",
+      "installedAt": "2026-11-03T02:26:48.022Z",
+      "updatedAt": "2026-11-03T02:26:48.022Z"
+    },
+    "constraint-driven-development": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/constraint-driven-development/SKILL.md",
+      "skillFolderHash": "7b3206ce9770c2a8d41c2daae9a50e111785815c",
+      "installedAt": "2026-11-03T02:26:48.023Z",
+      "updatedAt": "2026-11-03T02:26:48.023Z"
+    },
+    "test-driven-development": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "skillFolderHash": "0aebb36a48f863bb43b8ff49df76891694d9c035",
+      "installedAt": "2026-11-03T02:26:48.024Z",
+      "updatedAt": "2026-11-03T02:26:48.024Z"
+    },
+    "source-driven-development": {
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "skillPath": "skills/source-driven-development/SKILL.md",
+      "skillFolderHash": "80f7db00d09fde82ceb383a5b11bb00781a4d4dc",
+      "installedAt": "2026-11-03T02:26:48.025Z",
+      "updatedAt": "2026-11-03T02:26:48.025Z"
+    },
+    "ponytail-audit": {
+      "source": "dietrichgebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dietrichgebert/ponytail.git",
+      "skillPath": "skills/ponytail-audit/SKILL.md",
+      "skillFolderHash": "0c1468092a2b011b7acd369becea098f0c17f1c0",
+      "installedAt": "2026-11-03T02:38:01.883Z",
+      "updatedAt": "2026-11-03T02:38:01.883Z"
+    },
+    "ponytail-debt": {
+      "source": "dietrichgebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dietrichgebert/ponytail.git",
+      "skillPath": "skills/ponytail-debt/SKILL.md",
+      "skillFolderHash": "16c3b7953629510afa8f061f0fefa61a104e3020",
+      "installedAt": "2026-11-03T02:38:01.885Z",
+      "updatedAt": "2026-11-03T02:38:01.885Z"
+    },
+    "ponytail-gain": {
+      "source": "dietrichgebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dietrichgebert/ponytail.git",
+      "skillPath": "skills/ponytail-gain/SKILL.md",
+      "skillFolderHash": "c41e9e90173ddc6844c0bc44a89ba739534e06b0",
+      "installedAt": "2026-11-03T02:38:01.887Z",
+      "updatedAt": "2026-11-03T02:38:01.887Z"
+    },
+    "ponytail-help": {
+      "source": "dietrichgebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dietrichgebert/ponytail.git",
+      "skillPath": "skills/ponytail-help/SKILL.md",
+      "skillFolderHash": "f293d9e0ecff5da72cb4accf8a9e4717892cf0ad",
+      "installedAt": "2026-11-03T02:38:01.888Z",
+      "updatedAt": "2026-11-03T02:38:01.888Z"
+    },
+    "ponytail-review": {
+      "source": "dietrichgebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dietrichgebert/ponytail.git",
+      "skillPath": "skills/ponytail-review/SKILL.md",
+      "skillFolderHash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
+      "installedAt": "2026-11-03T02:38:01.889Z",
+      "updatedAt": "2026-11-03T02:38:01.889Z"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "skillFolderHash": "3116f3e62dbd02b44a598b1aa690d2a8938e8f89",
+      "installedAt": "2026-11-03T04:20:03.338Z",
+      "updatedAt": "2026-11-03T04:20:03.338Z"
+    },
+    "ui-ux-pro-max": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "skillFolderHash": "e421a9fda8e43f1a8dd7f42cbc655e5bca93ee8c",
+      "installedAt": "2026-11-03T04:21:59.642Z",
+      "updatedAt": "2026-11-03T04:21:59.642Z"
+    },
+    "ui-styling": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "skillPath": ".claude/skills/ui-styling/SKILL.md",
+      "skillFolderHash": "700e4c528244263c7ae8a3c679eea425967c06a1",
+      "installedAt": "2026-11-03T04:21:59.654Z",
+      "updatedAt": "2026-11-03T04:21:59.654Z"
+    },
+    "banner-design": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "skillPath": ".claude/skills/banner-design/SKILL.md",
+      "skillFolderHash": "8bb75e7487b992269a3d6a3dafc4710c1591fd50",
+      "installedAt": "2026-11-03T04:21:59.666Z",
+      "updatedAt": "2026-11-03T04:21:59.666Z"
+    },
+    "brand": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "skillPath": ".claude/skills/brand/SKILL.md",
+      "skillFolderHash": "587f291030a68a213b4aa1936dc4be8cb25adbc8",
+      "installedAt": "2026-11-03T04:21:59.671Z",
+      "updatedAt": "2026-11-03T04:21:59.671Z"
+    },
+    "design": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "skillPath": ".claude/skills/design/SKILL.md",
+      "skillFolderHash": "2129754d4424bc8fb26f5a6b5ecf9969208e907f",
+      "installedAt": "2026-11-03T04:21:59.680Z",
+      "updatedAt": "2026-11-03T04:21:59.680Z"
+    },
+    "design-system": {
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "skillPath": ".claude/skills/design-system/SKILL.md",
+      "skillFolderHash": "4b60947279d885f917ba7baae9154f75ed3d3c1b",
+      "installedAt": "2026-11-03T04:21:59.685Z",
+      "updatedAt": "2026-11-03T04:21:59.685Z"
     }
   },
   "dismissed": {
@@ -169,6 +646,7 @@
     "codex",
     "cursor",
     "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
     "kilo",
