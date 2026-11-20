@@ -1,3 +1,4 @@
+onboarding = false
 # herdr configuration
 # Place this file at ~/.config/herdr/config.toml
 
@@ -52,6 +53,7 @@ name = "terminal"
 # manifest_check = true
 
 [keys]
+next_agent = "prefix+ctrl+slash"
 # Prefix key to enter prefix mode (default: "ctrl+b")
 # Examples: "ctrl+b", "f12", "esc", "-"
 # Action bindings use explicit syntax: "prefix+n" requires the prefix;
@@ -84,13 +86,9 @@ next_workspace = "prefix+)"
 # remote_image_paste = "ctrl+v" # only active in herdr --remote; empty disables raw-key image paste
 new_tab = "prefix+t"
 rename_tab = "prefix+comma"
-# Match the tmux prefix keymap. Ctrl-h/j/k/l remains available through vim-herdr-navigation below.
+# Keep both tmux-style prefix bindings and direct Ctrl navigation.
 previous_tab = ["prefix+p", "prefix+ctrl+p"]
 next_tab = ["prefix+n", "prefix+ctrl+n"]
-focus_pane_left = ["prefix+h", "prefix+ctrl+h"]
-focus_pane_down = ["prefix+j", "prefix+ctrl+j"]
-focus_pane_up = ["prefix+k", "prefix+ctrl+k"]
-focus_pane_right = ["prefix+l", "prefix+ctrl+l"]
 last_pane = "prefix+semicolon"
 # switch_tab = "prefix+1..9"
 # switch_workspace = ""   # optional indexed binding, e.g. "prefix+shift+1..9"
@@ -143,6 +141,54 @@ key = "ctrl+l"
 type = "plugin_action"
 command = "vim-herdr-navigation.right"
 description = "navigate right (vim/herdr)"
+
+[[keys.command]]
+key = "prefix+h"
+type = "plugin_action"
+command = "vim-herdr-navigation.left"
+description = "navigate left (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+ctrl+h"
+type = "plugin_action"
+command = "vim-herdr-navigation.left"
+description = "navigate left (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+j"
+type = "plugin_action"
+command = "vim-herdr-navigation.down"
+description = "navigate down (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+ctrl+j"
+type = "plugin_action"
+command = "vim-herdr-navigation.down"
+description = "navigate down (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+k"
+type = "plugin_action"
+command = "vim-herdr-navigation.up"
+description = "navigate up (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+ctrl+k"
+type = "plugin_action"
+command = "vim-herdr-navigation.up"
+description = "navigate up (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+l"
+type = "plugin_action"
+command = "vim-herdr-navigation.right"
+description = "navigate right (tmux-style, wrapping)"
+
+[[keys.command]]
+key = "prefix+ctrl+l"
+type = "plugin_action"
+command = "vim-herdr-navigation.right"
+description = "navigate right (tmux-style, wrapping)"
 
 [[keys.command]]
 key = "prefix+y"
