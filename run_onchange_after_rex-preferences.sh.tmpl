@@ -1,0 +1,9 @@
+{{- if eq .chezmoi.os "darwin" -}}
+#!/bin/sh
+set -eu
+
+/usr/bin/defaults write com.superlogical.rex Workspace.terminalFontName -string HackGen
+/usr/bin/defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 14
+/usr/bin/defaults write com.superlogical.rex Workspace.terminalCellHeightPercent -float 0
+/usr/bin/defaults write com.superlogical.rex Workspace.terminalFontSmoothing -bool true
+{{ end -}}

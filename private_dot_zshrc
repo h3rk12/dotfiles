@@ -190,3 +190,12 @@ source "$HOME/.config/mise/init.zsh"
 # bun completions (deferred)
 zsh-defer -c '[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"'
 
+
+# Rex sends F12 for Ctrl+T followed by Shift+Y.
+if [[ -n ${REX_BLOCK-} && -x /usr/bin/pbcopy ]]; then
+  rex-copy-pwd() {
+    print -rn -- "$PWD" | /usr/bin/pbcopy
+  }
+  zle -N rex-copy-pwd
+  bindkey -M emacs $'\e[24~' rex-copy-pwd
+fi
