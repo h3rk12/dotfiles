@@ -1,0 +1,8 @@
+[tools]
+biome = "latest"
+ni = "30.6.0"
+node = "26"
+"npm:polar-cli" = "latest"
+pnpm = "latest"
+uv = "latest"
+
