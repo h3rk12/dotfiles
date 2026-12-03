@@ -10,7 +10,7 @@ after-login-command = []
 # 'after-startup-command' is run after 'after-login-command'
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
 after-startup-command = [
-  'exec-and-forget borders active_color=0xff00ff00 inactive_color=0x00000000 width=2.0'
+  'exec-and-forget borders active_color=0xff00ff00 inactive_color=0x00000000 width=2.0 hidpi=on order=above'
 ]
 
 # Start AeroSpace at login
@@ -51,6 +51,12 @@ exec-on-workspace-change = ['/bin/bash', '-c',
 # Useful if you don't use this macOS feature, but accidentally hit cmd-h or cmd-alt-h key
 # Also see: https://nikitabobko.github.io/AeroSpace/goodies#disable-hide-app
 automatically-unhide-macos-hidden-apps = true
+
+# Started at login, AeroSpace only gets launchd's PATH (/usr/bin:/bin:...),
+# so Homebrew's `borders` and `aerospace` would not be found.
+# /opt/homebrew (arm64) first: the old Intel brew in /usr/local is unsupported.
+[exec.env-vars]
+    PATH = '/opt/homebrew/bin:${PATH}'
 
 # Possible values: (qwerty|dvorak|colemak)
 # See https://nikitabobko.github.io/AeroSpace/guide#key-mapping
@@ -211,6 +217,10 @@ if.app-id = "org.alacritty"
 run = ["move-node-to-workspace 5"]
 
 [[on-window-detected]]
+if.app-id = 'com.superlogical.rex'
+run = ['move-node-to-workspace 5']
+
+[[on-window-detected]]
 if.app-id = "com.microsoft.VSCode"
 run = ["move-node-to-workspace 5"]
 
@@ -232,6 +242,10 @@ run = ['layout floating']
 
 [[on-window-detected]]
 if.app-id = 'de.rme-audio.TotalmixFX'
+run = ['layout floating']
+
+[[on-window-detected]]
+if.app-id = 'dev.kiri.app'
 run = ['layout floating']
 
 [[on-window-detected]]
