@@ -218,7 +218,7 @@ run = ["move-node-to-workspace 5"]
 
 [[on-window-detected]]
 if.app-id = 'com.superlogical.rex'
-run = ['move-node-to-workspace 5']
+run = ['layout tiling', 'move-node-to-workspace 5']
 
 [[on-window-detected]]
 if.app-id = "com.microsoft.VSCode"
