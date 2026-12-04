@@ -7,9 +7,14 @@
    *) echo "abort";;
 esac
 
+# A fresh Homebrew install is not on PATH yet in this shell.
+[ -x /opt/homebrew/bin/brew ] && eval "$(/opt/homebrew/bin/brew shellenv)"
+
+# Before-scripts run ahead of file targets, so ~/.Brewfile may not exist yet: read the source copy.
  read -n1 -p "Run brew bundle? (y/N): " yn
  case "$yn" in
-   [yY]*) brew bundle --file="$HOME/.Brewfile";;
+   [yY]*) brew trust --cask libracoder/kiri/kiri  # third-party tap casks are ignored until trusted
+          brew bundle --file={{ joinPath .chezmoi.sourceDir "dot_Brewfile" | quote }};;
    *) echo "abort";;
 esac
 

@@ -1,0 +1,306 @@
+# Claude Code plugins, applied by run_onchange_after_manage-claude-plugins.sh.tmpl via the Claude CLI.
+claude:
+  marketplaces:
+    claude-plugins-official: anthropics/claude-plugins-official
+    addy-agent-skills: addyosmani/agent-skills
+    brand-identity-skill: fatihaydost/brand-identity-skill
+    cc-skills: terrylica/cc-skills
+    craft: diego3g/craft
+    cursor-plugins: cursor/plugins
+    emilkowalski: emilkowalski/skills
+    genshijin: InterfaceX-co-jp/genshijin
+    imozuru: MaryCache/imozuru
+    impeccable: pbakaus/impeccable
+    interface-design: Dammyjay93/interface-design
+    intent: ghaida/intent
+    interfaces: jakubkrehel/skills
+    karpathy-skills: forrestchang/andrej-karpathy-skills
+    ponytail: DietrichGebert/ponytail
+    ui-ux-pro-max-skill: nextlevelbuilder/ui-ux-pro-max-skill
+  plugins:
+    cc-plugin-you-should-know@builtin: false
+    agent-skills@addy-agent-skills: true
+    brand-identity@brand-identity-skill: true
+    claude-md-management@claude-plugins-official: true
+    code-simplifier@claude-plugins-official: true
+    commit-commands@claude-plugins-official: true
+    context7@claude-plugins-official: true
+    craft@craft: true
+    emil@emilkowalski: true
+    expo@claude-plugins-official: false
+    frontend-design@claude-plugins-official: true
+    genshijin@genshijin: false
+    imozuru@imozuru: true
+    impeccable@impeccable: true
+    intent@intent: true
+    interfaces@interfaces: true
+    itp@cc-skills: true
+    mattpocock-skills@claude-plugins-official: true
+    modern-web-guidance@claude-plugins-official: true
+    ponytail@ponytail: true
+    pstack@cursor-plugins: true
+    railway@claude-plugins-official: true
+    sentry@claude-plugins-official: true
+    superpowers@claude-plugins-official: true
+    typescript-lsp@claude-plugins-official: true
+    ui-ux-pro-max@ui-ux-pro-max-skill: true
+
+# Skills in ~/.agents/skills (read by Codex; linked into ~/.claude/skills unless excluded),
+# installed by run_onchange_after_install-agent-skills.sh.tmpl with `npx skills add <source> -g -a codex`.
+skills:
+  sources:
+    GoogleChrome/modern-web-guidance:
+      - modern-web-guidance
+    Leonxlnx/taste-skill:
+      - design-taste-frontend
+    MaryCache/imozuru:
+      - imozuru
+    addyosmani/agent-skills:
+      - browser-testing-with-devtools
+      - constraint-driven-development
+      - frontend-ui-engineering
+      - planning-and-task-breakdown
+      - source-driven-development
+      - test-driven-development
+    alchaincyf/huashu-design:
+      - huashu-design
+    anthropics/skills:
+      - frontend-design
+    arvindrk/extract-design-system:
+      - extract-design-system
+    better-auth/skills:
+      - better-auth-best-practices
+      - create-auth
+    blader/humanizer:
+      - humanizer
+    citrolabs/ego-lite:
+      - ego-browser
+    cloudflare/security-audit-skill:
+      - security-audit
+    diego3g/craft:
+      - craft
+      - craft-critique
+      - craft-explore
+      - craft-setup
+      - craft-states
+      - craft-sync
+      - craft-system
+      - using-craft
+    emilkowalski/skills:
+      - animate
+      - animate-expo
+      - emil-design-eng
+      - prototype
+    expo/skills:
+      - expo-app-clip
+      - expo-brownfield
+      - expo-data-fetching
+      - expo-design-system
+      - expo-dev-client
+      - expo-dom
+      - expo-examples
+      - expo-migrate-module
+      - expo-module
+      - expo-native-ui
+      - expo-overview
+      - expo-project-structure
+      - expo-router
+      - expo-ui
+      - expo-upgrade
+      - expo-web-to-native
+    fatihaydost/brand-identity-skill:
+      - brand-identity
+    ghaida/intent:
+      - articulate
+      - blueprint
+      - evaluate
+      - fortify
+      - include
+      - intent
+      - investigate
+      - journey
+      - localize
+      - measure
+      - organize
+      - philosopher
+      - present
+      - specify
+      - storytelling
+      - strategize
+      - transpose
+      - wireframe
+    jakubantalik/transitions-dev:
+      - transitions-dev
+    jakubkrehel/make-interfaces-feel-better:
+      - make-interfaces-feel-better
+    jakubkrehel/skills:
+      - better-accessibility
+      - better-colors
+      - better-interface
+      - better-layout
+      - better-typography
+      - better-ui
+      - better-writing
+    kosta4a/tactile-design:
+      - tactile-design
+    makenotion/skills:
+      - notion-cli
+    mattpocock/skills:
+      - domain-modeling
+      - grill-with-docs
+      - grilling
+      - handoff
+      - to-tickets
+      - wayfinder
+    mickadesign/fluid-functionalism:
+      - fluid-functionalism
+    multica-ai/andrej-karpathy-skills:
+      - karpathy-guidelines
+    neondatabase/agent-skills:
+      - neon
+    nextlevelbuilder/ui-ux-pro-max-skill:
+      - banner-design
+      - brand
+      - design
+      - design-system
+      - ui-styling
+      - ui-ux-pro-max
+    pbakaus/impeccable:
+      - impeccable
+    railwayapp/railway-skills:
+      - use-railway
+    raphaelsalaja/userinterface-wiki:
+      - userinterface-wiki
+    resend/resend-skills:
+      - resend
+    ronykax/skills:
+      - draw-icons
+    shadcn-ui/ui:
+      - migrate-radix-to-base
+      - shadcn
+    tw93/Mole:
+      - mole
+    vercel-labs/agent-skills:
+      - web-design-guidelines
+    vercel-labs/skills:
+      - find-skills
+    yusukebe/ax:
+      - ax
+  # Not linked into ~/.claude/skills: an enabled Claude plugin already provides them.
+  claude_exclude:
+    - cua-driver
+    - rex
+    - animate
+    - animate-expo
+    - articulate
+    - better-accessibility
+    - better-colors
+    - better-interface
+    - better-layout
+    - better-typography
+    - better-ui
+    - better-writing
+    - blueprint
+    - brand-identity
+    - browser-testing-with-devtools
+    - constraint-driven-development
+    - craft
+    - craft-critique
+    - craft-explore
+    - craft-setup
+    - craft-states
+    - craft-sync
+    - craft-system
+    - create-verification-skill
+    - domain-modeling
+    - eas-app-stores
+    - eas-hosting
+    - eas-observe
+    - eas-simulator
+    - eas-update
+    - eas-update-insights
+    - eas-workflows
+    - emil-design-eng
+    - evaluate
+    - expo-animation
+    - expo-app-clip
+    - expo-brownfield
+    - expo-data-fetching
+    - expo-design-system
+    - expo-dev-client
+    - expo-dom
+    - expo-examples
+    - expo-module
+    - expo-native-ui
+    - expo-overview
+    - expo-project-structure
+    - expo-router
+    - expo-ui
+    - expo-upgrade
+    - expo-web-to-native
+    - fortify
+    - frontend-design
+    - frontend-ui-engineering
+    - grill-with-docs
+    - grilling
+    - handoff
+    - humanizer
+    - imozuru
+    - impeccable
+    - include
+    - intent
+    - investigate
+    - journey
+    - localize
+    - measure
+    - modern-web-guidance
+    - organize
+    - philosopher
+    - planning-and-task-breakdown
+    - ponytail
+    - ponytail-audit
+    - ponytail-debt
+    - ponytail-gain
+    - ponytail-help
+    - ponytail-review
+    - present
+    - prototype
+    - setup-pstack
+    - source-driven-development
+    - specify
+    - storytelling
+    - strategize
+    - teardown
+    - test-driven-development
+    - to-tickets
+    - transpose
+    - ui-ux-pro-max
+    - use-railway
+    - using-craft
+    - wayfinder
+    - wireframe
+
+# Codex plugins, installed by run_onchange_after_manage-codex-plugins.sh.tmpl.
+# Enabled/disabled state lives only in ~/.codex/config.toml, which chezmoi must not manage.
+codex:
+  marketplaces:
+    open-pstack: https://github.com/ericlitman/open-pstack.git
+    ponytail: https://github.com/DietrichGebert/ponytail.git
+    portal: https://github.com/spotify/portal-ai-plugins.git
+    sentry-plugin-marketplace: https://github.com/getsentry/plugin-codex.git
+  plugins:
+    - ponytail@ponytail
+    - pstack@open-pstack
+    - sentry@sentry-plugin-marketplace
+    - shunt@portal
+    - github@openai-curated-remote
+    - notion@openai-curated-remote
+    - plugin-management@openai-curated-remote
+    - superpowers@openai-curated-remote
+    - visualize@openai-curated-remote
+    - work-pets@openai-curated-remote
+  remove_plugins:
+    - visualize@openai-bundled
+  remove_marketplaces:
+    - pstack-claude
+    - pstack-for-codex-local
