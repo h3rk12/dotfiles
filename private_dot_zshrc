@@ -176,20 +176,17 @@ function add-abbr() {
 
 add-abbr
 
-export PATH="/usr/local/opt/openjdk@17/bin:$PATH"
-
 zsh-defer eval "$(zoxide init zsh)"
 
-# mise (auto-generate cache if missing)
-if [[ ! -f "$HOME/.config/mise/init.zsh" ]]; then
-  mise activate zsh > "$HOME/.config/mise/init.zsh"
-  zcompile "$HOME/.config/mise/init.zsh"
-fi
-source "$HOME/.config/mise/init.zsh"
+# mise: not cached, because `mise activate` output embeds a snapshot of PATH.
+eval "$(mise activate zsh)"
 
 # bun completions (deferred)
 zsh-defer -c '[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"'
 
+
+# Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
+case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
 
 # Rex sends F12 for Ctrl+T followed by Shift+Y.
 if [[ -n ${REX_BLOCK-} && -x /usr/bin/pbcopy ]]; then
