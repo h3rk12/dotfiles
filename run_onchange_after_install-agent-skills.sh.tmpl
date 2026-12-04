@@ -1,0 +1,54 @@
+#!/bin/sh
+# Installs the skills declared in .chezmoidata.yaml into ~/.agents/skills (Codex reads them there),
+# then links each one into ~/.claude/skills unless a Claude plugin already provides it.
+set -eu
+
+skills_dir="$HOME/.agents/skills"
+claude_dir="$HOME/.claude/skills"
+
+# chezmoi runs scripts without the interactive shell, so node from mise may not be on PATH yet.
+if ! command -v npx >/dev/null 2>&1 && command -v mise >/dev/null 2>&1; then
+  PATH="$(mise bin-paths | tr '\n' ':')$PATH"
+fi
+command -v npx >/dev/null 2>&1 || {
+  echo "npx is required to install agent skills." >&2
+  exit 1
+}
+
+install_missing() {
+  source=$1
+  shift
+  missing=
+  for name in "$@"; do
+    [ -e "$skills_dir/$name" ] || [ -L "$skills_dir/$name" ] || missing="$missing $name"
+  done
+  [ -n "$missing" ] || return 0
+  # -a codex writes only to ~/.agents/skills; Claude links are made below.
+  # shellcheck disable=SC2086
+  npx -y skills add "$source" -g -y -a codex -s $missing
+}
+{{ range $source, $names := .skills.sources }}
+install_missing {{ $source | quote }}{{ range $names }} {{ . | quote }}{{ end }}
+{{- end }}
+
+excluded_skills="{{ join " " .skills.claude_exclude }}"
+
+mkdir -p "$claude_dir"
+# Drop links whose skill was removed from ~/.agents/skills.
+for link in "$claude_dir"/*; do
+  [ -L "$link" ] && [ ! -e "$link" ] || continue
+  case "$(readlink "$link")" in
+    ../../.agents/skills/*) rm "$link" ;;
+  esac
+done
+for skill_dir in "$skills_dir"/*; do
+  [ -d "$skill_dir" ] || continue
+  skill_name=${skill_dir##*/}
+  case " $excluded_skills " in
+    *" $skill_name "*) continue ;;
+  esac
+  target="$claude_dir/$skill_name"
+  if [ ! -e "$target" ] && [ ! -L "$target" ]; then
+    ln -s "../../.agents/skills/$skill_name" "$target"
+  fi
+done
