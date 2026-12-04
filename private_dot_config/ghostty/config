@@ -13,7 +13,7 @@ cursor-opacity = 0.7
 
 window-padding-x = 5
 window-padding-y = 5
-window-padding-balance
+window-padding-balance = true
 window-save-state = always
 window-inherit-working-directory = true
 
