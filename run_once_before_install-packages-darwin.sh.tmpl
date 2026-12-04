@@ -13,7 +13,9 @@ esac
 # Before-scripts run ahead of file targets, so ~/.Brewfile may not exist yet: read the source copy.
  read -n1 -p "Run brew bundle? (y/N): " yn
  case "$yn" in
-   [yY]*) brew trust --cask libracoder/kiri/kiri  # third-party tap casks are ignored until trusted
+   [yY]*) # third-party tap entries are ignored until trusted
+          brew trust --cask libracoder/kiri/kiri niklasravnsborg/tap/hidenotch
+          brew trust --formula pleaseai/tap/shunt
           brew bundle --file={{ joinPath .chezmoi.sourceDir "dot_Brewfile" | quote }};;
    *) echo "abort";;
 esac
