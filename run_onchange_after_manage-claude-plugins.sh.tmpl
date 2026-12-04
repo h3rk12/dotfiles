@@ -1,0 +1,34 @@
+#!/bin/sh
+# Installs, enables and disables the plugins declared in .chezmoidata.yaml through the Claude CLI.
+# ~/.claude/settings.json is never managed by chezmoi.
+set -eu
+
+command -v claude >/dev/null 2>&1 || {
+  echo "Claude Code CLI is required to manage Claude plugins." >&2
+  exit 1
+}
+command -v jq >/dev/null 2>&1 || {
+  echo "jq is required to manage Claude plugins." >&2
+  exit 1
+}
+
+marketplaces=$(claude plugin marketplace list --json | jq -r '.[].name')
+plugins=$(claude plugin list --json)
+{{ range $name, $repo := .claude.marketplaces }}
+echo "$marketplaces" | grep -qxF {{ $name | quote }} || claude plugin marketplace add {{ $repo | quote }}
+{{- end }}
+{{ range $id, $enabled := .claude.plugins }}
+if ! echo "$plugins" | jq -e --arg id {{ $id | quote }} 'any(.[]; .id == $id)' >/dev/null; then
+  claude plugin install {{ $id | quote }} --scope user --yes
+  {{- if not $enabled }}
+  claude plugin disable {{ $id | quote }} --scope user
+  {{- end }}
+{{- if $enabled }}
+elif ! echo "$plugins" | jq -e --arg id {{ $id | quote }} 'any(.[]; .id == $id and .enabled)' >/dev/null; then
+  claude plugin enable {{ $id | quote }} --scope user
+{{- else }}
+elif echo "$plugins" | jq -e --arg id {{ $id | quote }} 'any(.[]; .id == $id and .enabled)' >/dev/null; then
+  claude plugin disable {{ $id | quote }} --scope user
+{{- end }}
+fi
+{{- end }}

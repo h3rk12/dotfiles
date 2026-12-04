@@ -1,0 +1,71 @@
+# Claude Code plugins, applied by run_onchange_after_manage-claude-plugins.sh.tmpl via the Claude CLI.
+claude:
+  marketplaces:
+    claude-plugins-official: anthropics/claude-plugins-official
+    addy-agent-skills: addyosmani/agent-skills
+    brand-identity-skill: fatihaydost/brand-identity-skill
+    cc-skills: terrylica/cc-skills
+    craft: diego3g/craft
+    cursor-plugins: cursor/plugins
+    emilkowalski: emilkowalski/skills
+    genshijin: InterfaceX-co-jp/genshijin
+    imozuru: MaryCache/imozuru
+    impeccable: pbakaus/impeccable
+    interface-design: Dammyjay93/interface-design
+    intent: ghaida/intent
+    interfaces: jakubkrehel/skills
+    karpathy-skills: forrestchang/andrej-karpathy-skills
+    ponytail: DietrichGebert/ponytail
+    ui-ux-pro-max-skill: nextlevelbuilder/ui-ux-pro-max-skill
+  plugins:
+    cc-plugin-you-should-know@builtin: false
+    agent-skills@addy-agent-skills: true
+    brand-identity@brand-identity-skill: true
+    claude-md-management@claude-plugins-official: true
+    code-simplifier@claude-plugins-official: true
+    commit-commands@claude-plugins-official: true
+    context7@claude-plugins-official: true
+    craft@craft: true
+    emil@emilkowalski: true
+    expo@claude-plugins-official: false
+    frontend-design@claude-plugins-official: true
+    genshijin@genshijin: false
+    imozuru@imozuru: true
+    impeccable@impeccable: true
+    intent@intent: true
+    interfaces@interfaces: true
+    itp@cc-skills: true
+    mattpocock-skills@claude-plugins-official: true
+    modern-web-guidance@claude-plugins-official: true
+    ponytail@ponytail: true
+    pstack@cursor-plugins: true
+    railway@claude-plugins-official: true
+    sentry@claude-plugins-official: true
+    superpowers@claude-plugins-official: true
+    typescript-lsp@claude-plugins-official: true
+    ui-ux-pro-max@ui-ux-pro-max-skill: true
+
+# Codex plugins, installed by run_onchange_after_manage-codex-plugins.sh.tmpl.
+# Enabled/disabled state lives only in ~/.codex/config.toml, which chezmoi must not manage.
+codex:
+  marketplaces:
+    open-pstack: https://github.com/ericlitman/open-pstack.git
+    ponytail: https://github.com/DietrichGebert/ponytail.git
+    portal: https://github.com/spotify/portal-ai-plugins.git
+    sentry-plugin-marketplace: https://github.com/getsentry/plugin-codex.git
+  plugins:
+    - ponytail@ponytail
+    - pstack@open-pstack
+    - sentry@sentry-plugin-marketplace
+    - shunt@portal
+    - github@openai-curated-remote
+    - notion@openai-curated-remote
+    - plugin-management@openai-curated-remote
+    - superpowers@openai-curated-remote
+    - visualize@openai-curated-remote
+    - work-pets@openai-curated-remote
+  remove_plugins:
+    - visualize@openai-bundled
+  remove_marketplaces:
+    - pstack-claude
+    - pstack-for-codex-local

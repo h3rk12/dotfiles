@@ -1,0 +1,30 @@
+#!/bin/sh
+# Installs the Codex plugins declared in .chezmoidata.yaml and removes known duplicates.
+# Enabled state lives in ~/.codex/config.toml, which chezmoi must not manage.
+set -eu
+
+command -v codex >/dev/null 2>&1 || {
+  echo "Codex CLI is required to manage Codex plugins." >&2
+  exit 1
+}
+
+has_marketplace() {
+  codex plugin marketplace list | awk -v wanted="$1" 'NR > 1 && $1 == wanted { found = 1 } END { exit !found }'
+}
+
+has_plugin() {
+  codex plugin list | awk -v wanted="$1" '$1 == wanted && $2 ~ /^installed,/ { found = 1 } END { exit !found }'
+}
+{{ range $name, $url := .codex.marketplaces }}
+has_marketplace {{ $name | quote }} || codex plugin marketplace add {{ $url | quote }}
+{{- end }}
+{{ range .codex.plugins }}
+# Non-fatal: account-hosted (@openai-curated-remote) plugins may need a login first.
+has_plugin {{ . | quote }} || codex plugin add {{ . | quote }} || echo "skipped: {{ . }}" >&2
+{{- end }}
+{{ range .codex.remove_plugins }}
+! has_plugin {{ . | quote }} || codex plugin remove {{ . | quote }}
+{{- end }}
+{{ range .codex.remove_marketplaces }}
+! has_marketplace {{ . | quote }} || codex plugin marketplace remove {{ . | quote }}
+{{- end }}
