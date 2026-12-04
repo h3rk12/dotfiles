@@ -188,6 +188,8 @@ skills:
       - ax
   # Not linked into ~/.claude/skills: an enabled Claude plugin already provides them.
   claude_exclude:
+    - cua-driver
+    - rex
     - animate
     - animate-expo
     - articulate
