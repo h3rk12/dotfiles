@@ -6,10 +6,11 @@ set -eu
 /usr/bin/defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 14
 /usr/bin/defaults write com.superlogical.rex Workspace.terminalCellHeightPercent -float 0
 /usr/bin/defaults write com.superlogical.rex Workspace.terminalFontSmoothing -bool true
+/usr/bin/defaults write com.superlogical.rex Workspace.terminalCopyOnSelect -bool false
 
 /usr/bin/defaults write com.superlogical.rex Workspace.activePaneBorderColor -string magenta
 /usr/bin/defaults write com.superlogical.rex Workspace.activePaneBorderTransition -string fade
-/usr/bin/defaults write com.superlogical.rex Workspace.cursorShadersEnabled -bool false
+/usr/bin/defaults write com.superlogical.rex Workspace.cursorShadersEnabled -bool true
 /usr/bin/defaults write com.superlogical.rex Workspace.darkThemeID -string ink-meridian
 /usr/bin/defaults write com.superlogical.rex Workspace.inactivePaneFadeMode -string none
 /usr/bin/defaults write com.superlogical.rex Workspace.interfaceStyle -string blendTheme
