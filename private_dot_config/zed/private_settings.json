@@ -7,6 +7,27 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "cli_default_open_behavior": "existing_window",
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "tab_size": 2,
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "inline_assistant_model": {
+      "provider": "copilot_chat",
+      "model": "claude-haiku-4.5",
+      "enable_thinking": false
+    },
+    "model_parameters": []
+  },
   "vim_mode": false,
   "format_on_save": "off",
   "buffer_font_family": "Intel One Mono",
@@ -24,6 +45,7 @@
     "background_coloring": "indent_aware"
   },
   "project_panel": {
+    "dock": "left",
     "auto_fold_dirs": true
   },
   "chat_panel": {
