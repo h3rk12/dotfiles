@@ -283,21 +283,7 @@ amber().setup{
         -- Main checkouts only: a linked worktree's .git is a file.
         repos = [[zoxide query -l | while IFS= read -r d; do if [ -d "$d/.git" ]; then printf '%s\n' "$d"; fi; done]],
         layout = function(wt)
-          local path = wt.path
-          return rex.layout.horizontal(0.6,
-            rex.layout.block{
-              flavor = terminal_shell,
-              label = "Agent",
-              options = { cwd = path, command = { "sh", "-c", [[
-agent=$(printf '%s\n' 'Claude Code' 'Codex' | fzf --prompt='Agent > ')
-case "$agent" in
-    'Claude Code') exec claude ;;
-    Codex) exec codex ;;
-    *) exec "${SHELL:-/bin/zsh}" -l ;;
-esac
-]] } },
-            },
-            rex.layout.block{ flavor = terminal_shell, label = "Shell", options = { cwd = path } })
+          return rex.layout.block{ flavor = terminal_shell, options = { cwd = wt.path } }
         end,
       },
     },
