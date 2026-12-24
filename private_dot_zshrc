@@ -188,11 +188,6 @@ zsh-defer -c '[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"'
 # Added by Kiri: its docker and kiri commands (kiri setup --uninstall removes this)
 case ":$PATH:" in *":$HOME/.kiri/bin:"*) ;; *) export PATH="$PATH:$HOME/.kiri/bin" ;; esac
 
-# Rex sends F12 for Ctrl+T followed by Shift+Y.
-if [[ -n ${REX_BLOCK-} && -x /usr/bin/pbcopy ]]; then
-  rex-copy-pwd() {
-    print -rn -- "$PWD" | /usr/bin/pbcopy
-  }
-  zle -N rex-copy-pwd
-  bindkey -M emacs $'\e[24~' rex-copy-pwd
-fi
+if command -v wt >/dev/null 2>&1; then eval "$(command wt config shell init zsh)"; fi
+
+export PATH="$HOME/.local/bin:$PATH"

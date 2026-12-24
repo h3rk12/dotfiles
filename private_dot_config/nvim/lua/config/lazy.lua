@@ -27,6 +27,14 @@ require("lazy").setup({
     -- import your plugins
     "itchyny/lightline.vim",
     {
+      "baggiponte/rex-navigator.nvim",
+      main = "rex-navigator",
+      cond = function()
+        return vim.env.REX_SESSION ~= nil and vim.env.REX_SESSION ~= ""
+      end,
+      opts = { terminal = false, wrap = false },
+    },
+    {
       'stevearc/oil.nvim',
       dependencies = { "nvim-tree/nvim-web-devicons" },
       opts = {},

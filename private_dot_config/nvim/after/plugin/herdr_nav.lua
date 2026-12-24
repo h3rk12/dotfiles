@@ -12,6 +12,10 @@
 -- or source it from your config after plugins load:
 --   dofile("/path/to/vim-herdr-navigation/editor/nvim.lua")
 
+if vim.env.REX_SESSION and vim.env.REX_SESSION ~= "" then
+  return
+end
+
 local function nav(wincmd, dir)
   local prev = vim.api.nvim_get_current_win()
   vim.cmd("wincmd " .. wincmd)

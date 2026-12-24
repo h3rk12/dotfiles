@@ -6,19 +6,19 @@ set -eu
 /usr/bin/defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 14
 /usr/bin/defaults write com.superlogical.rex Workspace.terminalCellHeightPercent -float 0
 /usr/bin/defaults write com.superlogical.rex Workspace.terminalFontSmoothing -bool true
-/usr/bin/defaults write com.superlogical.rex Workspace.terminalCopyOnSelect -bool false
 
 /usr/bin/defaults write com.superlogical.rex Workspace.activePaneBorderColor -string magenta
 /usr/bin/defaults write com.superlogical.rex Workspace.activePaneBorderTransition -string fade
 /usr/bin/defaults write com.superlogical.rex Workspace.cursorShadersEnabled -bool true
-/usr/bin/defaults write com.superlogical.rex Workspace.darkThemeID -string ink-meridian
+/usr/bin/defaults write com.superlogical.rex Workspace.darkThemeID -string whitby-bay
 /usr/bin/defaults write com.superlogical.rex Workspace.inactivePaneFadeMode -string none
 /usr/bin/defaults write com.superlogical.rex Workspace.interfaceStyle -string blendTheme
+/usr/bin/defaults write com.superlogical.rex Workspace.lastTabCloseBehavior -string keepSession
 /usr/bin/defaults write com.superlogical.rex Workspace.lightThemeID -string merino-light
 /usr/bin/defaults write com.superlogical.rex Workspace.sidebarShowsActivity -bool false
 /usr/bin/defaults write com.superlogical.rex Workspace.sidebarTextPointSize -float 14.0
 /usr/bin/defaults write com.superlogical.rex Workspace.tabIconTintMode -string off
 /usr/bin/defaults write com.superlogical.rex Workspace.tabStyle -string vertical
 /usr/bin/defaults write com.superlogical.rex Workspace.toolbarBehavior -string onHover
-/usr/bin/defaults write com.superlogical.rex rex.agents.names-sessions -bool false
+/usr/bin/defaults write com.superlogical.rex rex.agents.names-sessions -bool true
 {{ end -}}

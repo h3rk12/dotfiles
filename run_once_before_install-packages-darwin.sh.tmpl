@@ -15,8 +15,18 @@ esac
  case "$yn" in
    [yY]*) # third-party tap entries are ignored until trusted
           brew trust --cask libracoder/kiri/kiri niklasravnsborg/tap/hidenotch
-          brew trust --formula pleaseai/tap/shunt
+          brew trust --formula babarot/tap/rex-workspaces pleaseai/tap/shunt
+          # These taps are not at homebrew-<name>, so they are trusted by URL.
+          brew trust --tap https://github.com/rawnly/amber https://github.com/rednafi/rexdiff
           brew bundle --file={{ joinPath .chezmoi.sourceDir "dot_Brewfile" | quote }};;
+   *) echo "abort";;
+esac
+
+ read -n1 -p "Install rex-durable? (y/N): " yn
+ case "$yn" in
+   [yY]*) # pinned to a commit: it runs as a login service and types into shells
+          dir=$(mktemp -d)
+          curl -fsSL https://github.com/fazxes/rex-durable/archive/0300f09d455e1bc398419acfa9057af2464cbe24.tar.gz | tar -xz -C "$dir" --strip-components=1 && sh "$dir/install.sh" || echo "rex-durable was not installed";;
    *) echo "abort";;
 esac
 
